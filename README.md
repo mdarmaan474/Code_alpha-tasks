@@ -105,9 +105,9 @@ These projects were completed as part of the **CodeAlpha Java Programming Intern
 
 ## 👩‍💻 Author
 
-**Khushi Aggarwal**
-B.Tech CSE (AI)
-Java Developer | AI Enthusiast | Software Engineering Learner
+**MD Armaan**
+B.Tech CSE
+Java Developer | Software Engineering Learner
 
 ---
 ⭐ If you find these projects useful, consider giving this repository a star.
